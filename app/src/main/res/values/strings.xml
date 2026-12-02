@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">NEXORA VOICE AI</string>
+    <string name="accessibility_service_description">NEXORA VOICE AI uses Android Accessibility only when you trigger voice or automation commands (such as scrolling, going back, tapping a labeled control, or reading non-sensitive screen text). Passwords, banking apps, OTPs, and payment screens are strictly excluded, and you can stop automation anytime.</string>
+    <string name="notification_channel_wake_word">Nexora Wake Word Service</string>
+    <string name="notification_channel_wake_word_desc">Active foreground notification while optional hands-free wake-word listening is running.</string>
+</resources>

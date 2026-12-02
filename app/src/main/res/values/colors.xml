@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nexora_obsidian">#05070C</color>
+    <color name="nexora_surface">#0D121F</color>
+    <color name="nexora_cyan">#22D3EE</color>
+    <color name="nexora_violet">#8B5CF6</color>
+    <color name="ic_launcher_bg">#03060D</color>
+</resources>

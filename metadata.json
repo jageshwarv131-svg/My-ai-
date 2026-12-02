@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA VOICE AI",
+  "description": "Privacy-first bilingual Hindi and English native Android voice automation assistant with official accessibility, device controls, custom voice commands, and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
